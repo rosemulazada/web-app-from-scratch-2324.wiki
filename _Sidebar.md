@@ -1,1 +1,3 @@
-# Info
+# Documentation
+
+[test](#test)
