@@ -6,7 +6,7 @@ With that being said, you'll find the following in this Wiki:
 
 ## Table of Contents
 These two, I will discuss interchangeably on the same pages, and per 'scene' in my application.
-- [My thought process and the steps I took](https://github.com/rosemulazada/web-app-from-scratch-2324/wiki/My-steps)
+- [My thought process and the steps I took](#process)
 - Errors, bugs and workarounds[#errors]
 
 This one gets its own little page. :)
