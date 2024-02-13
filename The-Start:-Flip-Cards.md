@@ -2,10 +2,6 @@ To start with, I quite quickly gained a vision for what I wanted to achieve with
 
 Curious about this concept, it was the first thing I put into my code, just to have some content to start off with. I wouldn't start implementing anything serious into this section until after I had set up a nice navigation, which we'll get into after this.
 
-If you'd like to skip ahead, here's a little index.
-1. [The Start: Flip Cards](#The-start)
-2. [Dynamic page loading](#Dynamic-page-loading)
-
 ### The start
 This was the start I made.
 ```html
