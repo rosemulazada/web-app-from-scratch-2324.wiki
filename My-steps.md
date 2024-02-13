@@ -125,3 +125,27 @@ const DYNAMIC_PAGES = {
 };
 
 ```
+
+This in itself is nothing all too special. It's more so the actual 'functionality' to transition between these pages. It's not one set function, as each page has a different trigger.
+
+Back to some nice, color-coded code.
+```js
+const masterSwordScene = new DOMParser().parseFromString(
+  DYNAMIC_PAGES.Pages["master-sword"],
+  "text/html"
+).body.firstChild;
+
+const cardsRevealedScene = new DOMParser().parseFromString(
+  DYNAMIC_PAGES.Pages["cards-revealed"],
+  "text/html"
+).body.firstChild;
+
+const itemPopup = new DOMParser().parseFromString(
+  DYNAMIC_PAGES.Pages["item-popup"],
+  "text/html"
+).body.firstChild;
+
+const bodyElement = document.getElementsByTagName("body")[0];
+bodyElement.appendChild(masterSwordScene);
+```
+
