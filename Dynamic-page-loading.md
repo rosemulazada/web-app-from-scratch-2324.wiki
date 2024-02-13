@@ -1,0 +1,106 @@
+
+### Dynamic page loading
+
+I figured that I should get this part set up fast, since I didn't want to write HTML code and then write a code afterwards that appends the code, because I've done this before and had trouble with the, particularly JavaScript code, no longer manipulating the HTML as it should once it was dynamically loaded in.. despite everything appearing to be correct. So to prevent this and learn from my mistakes, I took this measure.
+
+Also, dynamic page loading was a **must,** considering the fact that this project was meant to be a **one-pager** and my concept contains several pages. Oops.
+ 
+First, I made an object of objects, with each key containing a page with the value being a template string full of HTML. Brace yourself: this is hard for me to look at too, considering it's no longer color-coded the way we're used to HTML being.
+```js
+const DYNAMIC_PAGES = {
+  Pages: {
+    "master-sword": `
+      <main class="master-sword-main">
+        <section class="zelda--wrap">
+          <section class="zelda--dialog--wrap">
+            <p class="zelda--name">
+              Rose
+            </p>
+            <section class="zelda--dialog--inner">
+              <p class="zelda--dialog--text">
+                Traveler! Get to know <span class="zelda--highlight">me</span> by picking up the <span class="zelda--highlight">Master Sword</span>! Only you can do it..
+              </p>
+            </section>
+            <section class="zelda--triangle"></section>
+          </section>
+        </section>
+
+        <section id="master-sword-container">
+          <section id="master-sword">
+            <img src="./assets/images/sharp-mastersword.png" alt="Master Sword"/>
+          </section>
+        </section>
+
+      </main>
+    `,
+    "item-popup": `
+      <main class="item-popup-main">
+        <section class="zelda--wrap">
+          <section class="zelda--dialog--wrap">
+            <section class="zelda--dialog--inner">
+              <section id="deck-row">
+                <img class="stacked-cards" src="./assets/images/stacked-cards.png" alt="Stacked deck of cards.">
+              </section>
+              <section id="deck-column">
+                <h1>Deck of Cards</h1>
+                <span></span>
+                <p>The Master Sword's spirit revealed to you.. a deck of cards? What could these contain?</p>
+              </section>
+            </section>
+            <section class="zelda--triangle"></section>
+          </section>
+        </section>
+      </main>
+    `,
+    "cards-revealed": `
+      <main class="cards-revealed-main">
+        <h1 aria-label="Heading: View your cards!">View your cards!</h1>
+        <section class="cards-container" role="list" aria-label="About me List">
+          <section class="flip-card box" tabindex="0" aria-label="Flip Card">
+            <section class="flip-card__front-side" aria-hidden="true">
+              <img class="hyrule-crest" src="./assets/images/hyrule-crest-unedited-removebg-preview.png" alt="Hyrule Crest" aria-label="Image: Hyrule Crest"/>
+            </section>
+            <section class="flip-card__back-side"></section>
+          </section>
+          <section class="flip-card box" role="group" tabindex="0" aria-label="Flip Card">
+            <section class="flip-card__front-side" aria-hidden="true">
+              <img class="hyrule-crest" src="./assets/images/hyrule-crest-unedited-removebg-preview.png" alt="Hyrule Crest" aria-label="Image: Hyrule Crest"/>
+            </section>
+            <section class="flip-card__back-side"></section>
+          </section>
+          <section class="flip-card box" role="group" tabindex="0" aria-label="Flip Card">
+            <section class="flip-card__front-side" aria-hidden="true">
+              <img class="hyrule-crest" src="./assets/images/hyrule-crest-unedited-removebg-preview.png" alt="Hyrule Crest" aria-label="Image: Hyrule Crest"/>
+            </section>
+            <section class="flip-card__back-side"></section>
+          </section>
+        </section>
+      </main>
+    `,
+  },
+};
+
+```
+
+This in itself is nothing all too special. It's more so the actual 'functionality' to transition between these pages. It's not one set function, as each page has a different trigger.
+
+Back to some nice, color-coded code.
+```js
+const masterSwordScene = new DOMParser().parseFromString(
+  DYNAMIC_PAGES.Pages["master-sword"],
+  "text/html"
+).body.firstChild;
+
+const cardsRevealedScene = new DOMParser().parseFromString(
+  DYNAMIC_PAGES.Pages["cards-revealed"],
+  "text/html"
+).body.firstChild;
+
+const itemPopup = new DOMParser().parseFromString(
+  DYNAMIC_PAGES.Pages["item-popup"],
+  "text/html"
+).body.firstChild;
+
+const bodyElement = document.getElementsByTagName("body")[0];
+bodyElement.appendChild(masterSwordScene);
+```
