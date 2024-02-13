@@ -1,6 +1,3 @@
-
-### Dynamic page loading
-
 I figured that I should get this part set up fast, since I didn't want to write HTML code and then write a code afterwards that appends the code, because I've done this before and had trouble with the, particularly JavaScript code, no longer manipulating the HTML as it should once it was dynamically loaded in.. despite everything appearing to be correct. So to prevent this and learn from my mistakes, I took this measure.
 
 Also, dynamic page loading was a **must,** considering the fact that this project was meant to be a **one-pager** and my concept contains several pages. Oops.
