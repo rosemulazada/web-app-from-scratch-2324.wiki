@@ -2,7 +2,7 @@ The API I've used for my Zelda content and the JSON file I've used for my own da
 
 I've also written multiple ```async/await``` functions to retrieve data from different parts of the API. I could have done this in one function, but I decided that that was a lot of work, and that there was nothing wrong with simply making the page await all the promises to be returned before any actions were executed rather than making one call and filtering needlessly through a lot of data.
 
-A link to the Hyrule Compendium API Docs can be found [here.]() This can, of course, also be retrieved later on from either my ```README.md``` or the [External Data Sources](link) tab at a later time.
+A link to the Hyrule Compendium API Docs can be found [here.]() This can, of course, also be retrieved later on from either my ```README.md``` or the [External Data Sources](https://github.com/rosemulazada/web-app-from-scratch-2324/wiki/External-Data-Sources) tab at a later time.
 
 When I started, I had a bit of a different vision for my code: I figured that I could retrieve different entries of monsters from the game from one link: and that would be my only API. I wrote an ```async/await``` function that took an ```entryNumber``` as a parameter, and passed the entryNumber of the monster that I wanted to retrieve to the function on ```DOMContentLoaded```
 
