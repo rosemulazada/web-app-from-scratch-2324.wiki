@@ -165,6 +165,8 @@ Now, the variable ```clientY``` lives inside a function inside a function. The d
 
 So you could only imagine what I was hearing.
 
+Or, if you don't want to imagine, I've provided a link to the audio on YouTube. Be warned that it is [very loud.](youtube link)
+
 
 Since I still needed to write the actual code concerning the specific triggers and events in which I would consequently append the last page to using ```replaceChild(a,b)```, I will be leaving it up to you here what you decide to do: either continue reading on the code where I append said pages, though without context of what the surrounding conditions mean, or go on to [the next step](#...) and read everything in order, where I will also briefly discuss the appending of the elements.
 
