@@ -3,7 +3,7 @@
 3. [The article about alternatives to innerHTML and appendChild()](https://marian-caikovski.medium.com/modern-alternatives-to-innerhtml-and-appendchild-296b9e5a5d28)
 4. [The origin of the audio file I used](https://www.youtube.com/watch?v=OenXGHmL48U&list=PL6UM04F9igDbjpbkKYuFnUvn6eNGOJlHT&index=13)
 5. [The Hyrule Compendium API](https://github.com/rosemulazada/web-app-from-scratch-2324/wiki/Hyrule-Compendium-API-&-Personal-Data-JSON)
-6. [Difference between window.onload and document.ready](https://www.edureka.co/community/183588/difference-between-window-load-and-document-ready-functions#:~:text=The%20key%20difference%20between%20%24(,before%20all%20images%2Ciframes%20etc.)
+6. [Difference between window.onload and document.ready](https://www.edureka.co/community/183588/difference-between-window-load-and-document-readyfunctions#:~:text=The%20key%20difference%20between%20%24(,before%20all%20images%2Ciframes%20etc.))
 7. [How to detect arrow key presses in JavaScript](https://stackoverflow.com/questions/5597060/detecting-arrow-key-presses-in-javascript)
 8. [The Zelda dialog box-popup](https://codepen.io/mHansen/pen/xxZwLVY)
 9. [Background on the 'dynamic cards revealed' page](https://www.deviantart.com/sunnytp/art/Sheikah-system-wallpaper-1920-1080-764159748)
@@ -12,7 +12,6 @@
 12. [The filter CSS property on MDN](https://developer.mozilla.org/en-US/docs/Web/CSS/filter)
 13. [The used font: Hylia Serif](https://zeldauniverse.net/media/fonts/)
 14. [The forest image used on the second page](https://oyster.ignimgs.com/mediawiki/apis.ign.com/the-legend-of-zelda-breath-of-the-wild-2/0/0f/Korok_Forest.jpg?width=1024)
-IMAGES
 15. [The master sword image (background)](https://assetsio.reedpopcdn.com/zelda-breath-of-the-wild-meesterzwaard-master-sword-krijgen-1489684398301.jpg?width=690&quality=75&format=jpg&dpr=2&auto=webp)
 16. [The Master Sword itself](https://preview.redd.it/c1dnsj3xn9e41.jpg?width=1080&crop=smart&auto=webp&s=c798ef8ef1a9b08f687fbfceb03bca5a39294319)
 17. [Photo of Mipha from BOTW](https://zeldawiki.wiki/wiki/File:BotW_Mipha_Artwork.png)
