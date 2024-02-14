@@ -36,4 +36,29 @@ async function getHyruleCompendiumAPI(entryNumber) {
 }
 ```
 
+Later on, I scrapped appending it to the cardsRevealedScene variable directly and decided it was time to put it into the actual cards because now it was just being added to the bottom of the page.
+```js
+itemPopup.addEventListener("click", () => {
+  bodyElement.replaceChild(cardsRevealedScene, itemPopup);
+  // i retrieved the flip cards by classname, which gave me back a HTMLCollection that i could loop over.
+  flipCard = document.getElementsByClassName("flip-card__back-side");
+
+  // for every flip card, do the following
+  for (let i = 0; i < flipCard.length; i++) {
+    // console log the corresponding index of flip card that you are on, so i can check if you got them all
+    console.log(flipCard[i]);
+    // ... left off here
+    flipCard[i].appendChild(imageElement.cloneNode());
+    let dynamicImageEntry = document.createElement("img");
+    let h2Element = document.createElement("h2");
+    console.log(h2Element);
+    h2Element.textContent = `${allEntryData[i].apiData.name}`;
+    dynamicImageEntry.src = `${allEntryData[i].dynamicImagePath}`;
+    flipCard[i].appendChild(h2Element);
+    flipCard[i].appendChild(dynamicImageEntry.cloneNode());
+  }
+});
+```
+ For each index of flip card, I appended the same image to the cards. This wa
+
 I had to end up scrapping this code, but it was valuable in teaching me how to handle the API for when I later on ended up getting the actual API content I wanted to use.
