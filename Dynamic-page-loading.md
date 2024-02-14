@@ -73,7 +73,7 @@ bodyElement.appendChild(masterSwordScene);
 
 I intentionally choose to store the HTML and parse it using ```new DOMParser()``` in ```innerHTML```'s stead, as it allow me more control over the content before I decide to append it to the HTML, as opposed to the other method in which you would typically have to ensure everything is in order before appending it. This method allows me peace of mind and it's nice to have it all stored in a little variable I can call on from anywhere in the code. This is my first time using this, and I feel it's a method I will remember and hopefully optimize on even further going forwards.
 
-Contrary to my earlier words, I did at first end up using innerHTML, out of pure force of habit.. Here's that code.
+Contrary to my earlier words, I did at first end up using ```innerHTML```, out of pure force of habit.. Here's that code.
 
 ```js
 // if you recall from the previous page, clientY is the variable that stores the Y position of the users cursor while dragging is taking place.
