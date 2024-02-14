@@ -55,7 +55,7 @@ if (clientY < 500 && !hasInteracted) {
   setTimeout(switchScenes, 8000);
   // new code starts here
   function play() {
-    let audio = new Audio("./assets/audio/buildup-audio.mp3");
+    let audio = new Audio("./assets/audio/tloz-audio.mp3");
     audio.play();
   }
 
@@ -86,7 +86,7 @@ if (clientY < 500 && !hasInteracted) {
   // new code starts here
   if (hasInteracted) {
     function play() {
-      let audio = new Audio("./assets/audio/buildup-audio.mp3");
+      let audio = new Audio("./assets/audio/tloz-audio.mp3");
       audio.play();
     }
 
@@ -109,7 +109,7 @@ But this did the exact same thing. Then, I separated them:
     
     if (hasInteracted === true) {
       function play() {
-        var audio = new Audio("../docs/assets/audio/buildup-audio.mp3");
+        var audio = new Audio("./assets/audio/tloz-audio.mp3");
         audio.play();
       }
       console.log("hasInteracted is true");
@@ -133,7 +133,7 @@ if (clientY < 500 && !hasInteracted) {
 function checkHasInteracted() {
   if (hasInteracted === true) {
     function play() {
-      var audio = new Audio("../docs/assets/audio/buildup-audio.mp3");
+      var audio = new Audio("./assets/audio/tloz-audio.mp3");
       audio.play();
     }
     console.log("hasInteracted is true");
