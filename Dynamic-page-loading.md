@@ -102,7 +102,7 @@ const bodyElement = document.getElementsByTagName("body")[0];
 bodyElement.appendChild(masterSwordScene);
 ```
 
-I intentionally choose to store the HTML and parse it using new DOMParser() in innerHTML's stead, as it allow me more control over the content before I decide to append it to the HTML, as opposed to the other method in which you would typically have to ensure everything is in order before appending it. This method allows me peace of mind and it's nice to have it all stored in a little variable I can call on from anywhere in the code. This is my first time using this, and I feel it's a method I will remember and hopefully optimize on even further going forwards.
+I intentionally choose to store the HTML and parse it using ```new DOMParser()``` in ```innerHTML```'s stead, as it allow me more control over the content before I decide to append it to the HTML, as opposed to the other method in which you would typically have to ensure everything is in order before appending it. This method allows me peace of mind and it's nice to have it all stored in a little variable I can call on from anywhere in the code. This is my first time using this, and I feel it's a method I will remember and hopefully optimize on even further going forwards.
 
 Since I still needed to write the actual code concerning the specific triggers and events in which I would consequently append the other pages to using ```replaceChild(a,b)```, I will be leaving it up to you here what you decide to do: either continue reading on the code where I append said pages, though without context of what the surrounding conditions mean, or go on to [the next step](#...) and read everything in order, where I will also briefly discuss the appending of the elements.
 
