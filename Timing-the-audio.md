@@ -160,3 +160,5 @@ function switchScenes() {
     play();
 }
 ```
+
+```SIDE NOTE:``` for a long time I was thinking of writing a code that aborts the error that you must interact with the document or an audio will not play, which was a problem that was present for a long time: you could move the master sword and no sound would play. However, I eventually added a popup, so this was not necessary anymore, as this counts as an interaction so the error no longer shows.
