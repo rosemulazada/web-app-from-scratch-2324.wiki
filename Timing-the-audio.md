@@ -148,13 +148,15 @@ Now the audio plays only once, and does not explode my ears, your ears, or the u
 This code has remained the same, other than the fact that to avoid having to perfectly time the moment that the audio file starts playing (since it overlaps two pages - a buildup of the audio on the first page as it fades out, and the conclusion of the audio once the second page appears), I've split the audio up into just those two parts: ```./assets/audio/buildup-audio.mp3``` and ```./assets/audio/reveal.mp3```, and the latter of which will be played as soon as the second page is appended. I tried to seek an already existing function to make this work, and so I was able to expand on ```switchScenes()```
 
 ```js
-    function switchScenes() {
-      bodyElement.replaceChild(itemPopup, masterSwordScene);
-      bodyElement.classList.remove("master-sword-main-transition");
-      function play() {
+function switchScenes() {
+    bodyElement.replaceChild(itemPopup, masterSwordScene);
+    bodyElement.classList.remove("master-sword-main-transition");
+
+    function play() {
         let audio = new Audio("./assets/audio/reveal-audio.mp3");
         audio.play();
-      }
-      play();
     }
+
+    play();
+}
 ```
