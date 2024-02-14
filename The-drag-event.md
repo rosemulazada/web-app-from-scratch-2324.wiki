@@ -2,6 +2,8 @@ This code was heavily sourced from [the original by W3Schools,](https://www.w3sc
 
 At first, I played around in their remote editor (which I didn't know they had but it was quite nice to play around in without being worried about losing my work!) I've set it up in a [CodePen](https://codepen.io/roza-m/pen/abMPBqz?editors=1010) to see the base code I ended up putting into this project as a foundation to work up from. I focused on simply making something happen once you had dragged a certain amount. Beware the sudden, bright red background.
 
+In the below code block, I've kept the original code and commented out what I changed or didn't use, and explained with annotations.
+
 ```js
 
 // make the "master-sword-container" draggable
