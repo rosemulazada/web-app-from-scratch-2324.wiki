@@ -22,6 +22,7 @@ Of course, no project is without its ups and downs. So here, I have a checklist 
  - A black overlay behind the dialogue text that fades out when you click the dialogue box away
  - Dialogue sound effects like in TLoZ games
  - The slightly off-center triangle in the dialogue boxes.. if you hadn't noticed it before, you will now. Sorry.
+ - I would have, beforehand, put more thought into how I structured the code - or rather I would plan out my functions and variables to achieve this. I kind of went in without a greater gameplan: I had ideas, but bits and pieces, and in a sense this was nice because it made it bite-sized, but it also could have avoided some troubles if I had done this AND been mindful of the bigger picture.
 
 That's just about the project itself though; there are other things not directly related to it that I find worthy of being reflected on. I'm beginning to build up my confidence as a developer, and I recognise that there is A) a lot to learn that has been out for long and B) forever and always something that will be the next hot thing to learn. But I have to say that I have the idea that I've expanded my knowledge so much in the span of this mini-project, and I could do so while creating something that I truly enjoy! So it was a win-win for me on all fronts.. and ends, badum tss. 
 
