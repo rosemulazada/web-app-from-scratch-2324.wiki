@@ -44,8 +44,7 @@ function draggableElement(draggableElementEvent) {
 
   // event handler for mousemove and touchmove events
   function elementDrag(e) {
-    // preventDefault is redundant because there is no text to be 'accidentally' 
-    selected or anything of the sort that conflicts with the intended result
+    // preventDefault is redundant because there is no text to be 'accidentally' selected or anything of the sort that conflicts with the intended result
     // e.preventDefault();
     // check if event is a touch event and get the correct coordinates
     // var clientX = e.clientX || e.touches[0].clientX;
