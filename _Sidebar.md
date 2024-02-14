@@ -8,3 +8,5 @@ As promised, here, I'll start on discussing the actual process from start to fin
 3. [Dynamic page loading](https://github.com/rosemulazada/web-app-from-scratch-2324/wiki/Dynamic-page-loading)
 4. [Timing the audio](https://github.com/rosemulazada/web-app-from-scratch-2324/wiki/Timing-the-audio)
 5. [Hyrule Compendium API & Personal Data JSON](https://github.com/rosemulazada/web-app-from-scratch-2324/wiki/Hyrule-Compendium-API-&-Personal-Data-JSON)
+6. [Accessibility]()
+7. [Reflecting on this project]()
