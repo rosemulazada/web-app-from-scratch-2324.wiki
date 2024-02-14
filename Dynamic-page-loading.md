@@ -8,46 +8,15 @@ const DYNAMIC_PAGES = {
   Pages: {
     "master-sword": `
       <main class="master-sword-main">
-        <section class="zelda--wrap">
-          <section class="zelda--dialog--wrap">
-            <p class="zelda--name">
-              Rose
-            </p>
-            <section class="zelda--dialog--inner">
-              <p class="zelda--dialog--text">
-                Traveler! Get to know <span class="zelda--highlight">me</span> by picking up the <span class="zelda--highlight">Master Sword</span>! Only you can do it..
-              </p>
-            </section>
-            <section class="zelda--triangle"></section>
-          </section>
-        </section>
-
         <section id="master-sword-container">
           <section id="master-sword">
             <img src="./assets/images/sharp-mastersword.png" alt="Master Sword"/>
           </section>
         </section>
-
       </main>
     `,
     "item-popup": `
-      <main class="item-popup-main">
-        <section class="zelda--wrap">
-          <section class="zelda--dialog--wrap">
-            <section class="zelda--dialog--inner">
-              <section id="deck-row">
-                <img class="stacked-cards" src="./assets/images/stacked-cards.png" alt="Stacked deck of cards.">
-              </section>
-              <section id="deck-column">
-                <h1>Deck of Cards</h1>
-                <span></span>
-                <p>The Master Sword's spirit revealed to you.. a deck of cards? What could these contain?</p>
-              </section>
-            </section>
-            <section class="zelda--triangle"></section>
-          </section>
-        </section>
-      </main>
+      <main class="item-popup-main"></main>
     `,
     "cards-revealed": `
       <main class="cards-revealed-main">
