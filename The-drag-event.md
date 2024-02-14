@@ -9,7 +9,7 @@ function draggableElement(draggableElementEvent) {
   //   pos3 = 0,
   //   pos4 = 0;
 
-  // Check for both mousedown and touchstart events
+  // check for both mousedown and touchstart events
   if (document.getElementById("master-sword")) {
     draggableElementEvent.addEventListener("mousedown", dragMouseDown);
     draggableElementEvent.addEventListener("touchstart", dragMouseDown);
@@ -17,7 +17,7 @@ function draggableElement(draggableElementEvent) {
 
   function dragMouseDown(e) {
     e.preventDefault();
-    // Check if the event is a touch event and get the correct coordinates
+    // check if the event is a touch event and get the correct coordinates
     // var clientX = e.clientX || e.touches[0].clientX;
     var clientY = e.clientY || e.touches[0].clientY;
 
