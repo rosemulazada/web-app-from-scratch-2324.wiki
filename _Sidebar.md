@@ -3,7 +3,7 @@
 ## The process
 As promised, here, I'll start on discussing the actual process from start to finish. What were my thoughts, what did I try; how did it go, what problems did I face along the way, etc. 
 
-1. [The Start: Flip Cards](https://github.com/rosemulazada/web-app-from-scratch-2324/wiki/The-Start:-Flip-Cards)
+1. [The Start: Flip cards](https://github.com/rosemulazada/web-app-from-scratch-2324/wiki/The-Start:-Flip-Cards)
 2. [The drag event](https://github.com/rosemulazada/web-app-from-scratch-2324/wiki/The-drag-event)
 3. [Dynamic page loading](https://github.com/rosemulazada/web-app-from-scratch-2324/wiki/Dynamic-page-loading)
 4. [Timing the audio](https://github.com/rosemulazada/web-app-from-scratch-2324/wiki/Timing-the-audio)
