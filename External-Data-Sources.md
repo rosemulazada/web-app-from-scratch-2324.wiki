@@ -16,3 +16,4 @@
 16. [The Master Sword itself](https://preview.redd.it/c1dnsj3xn9e41.jpg?width=1080&crop=smart&auto=webp&s=c798ef8ef1a9b08f687fbfceb03bca5a39294319)
 17. [Photo of Mipha from BOTW](https://zeldawiki.wiki/wiki/File:BotW_Mipha_Artwork.png)
 18. [Photo of Urbosa from BOTW](https://zeldawiki.wiki/wiki/File:BotW_Urbosa_Artwork.png)
+19. [Word boundaries for selecting the first letter of each word in a string](https://stackoverflow.com/questions/8279859/get-first-letter-of-each-word-in-a-string-in-javascript)
