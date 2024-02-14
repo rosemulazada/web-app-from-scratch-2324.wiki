@@ -17,6 +17,8 @@ Of course, no project is without its ups and downs. So here, I have a checklist 
  - More advanced animations
  - A (fleshed out) third card
  - Make a more convincing sword (it's cut in half currently hah)
+ - A black overlay behind the dialogue text that fades out when you click the dialogue box away
+ - Dialogue sound effects like in TLoZ games
 
 That's just about the project itself though; there are other things not directly related to it that I find worthy of being reflected on. I'm beginning to build up my confidence as a developer, and I recognise that there is A) a lot to learn that has been out for long and B) forever and always something that will be the next hot thing to learn. But I have to say that I have the idea that I've expanded my knowledge so much in the span of this mini-project, and I could do so while creating something that I truly enjoy! So it was a win-win for me on all fronts.. and ends, badum tss. 
 
