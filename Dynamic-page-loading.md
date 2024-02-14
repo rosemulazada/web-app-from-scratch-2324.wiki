@@ -110,13 +110,16 @@ Contrary to my earlier words, I did at first end up using innerHTML, out of pure
 // if you recall from the previous page, clientY is the variable that stores the Y position of the users cursor while dragging is taking place.
 // if this value is smaller than 500 AND the user has not interacted (aka hasInteracted = false), execute the following code.. 
 if (clientY < 500 && !hasInteracted) {
-// set hasInteracted to true
+      // set hasInteracted to true
       hasInteracted = true;
-// add the class .master-sword-main-transition to the body. i will show this keyframe animation under this javascript. it makes the page fade out to white over the course of 10 seconds.
+      // add the class .master-sword-main-transition to the body. i will show this 
+      keyframe animation under this javascript. it makes the page fade out to white over 
+      the course of 10 seconds.
       bodyElement.classList.add("master-sword-main-transition");
-// set a timeout event for 8000ms/8s, and once this time has passed, execute function switchScenes()
+      // set a timeout event for 8000ms/8s, and once this time has passed, execute 
+      function switchScenes()
       setTimeout(switchScenes, 8000);
-// execute checkHasInteracted()
+      // execute checkHasInteracted()
       checkHasInteracted();
     }
 ```
@@ -140,6 +143,8 @@ Here is the simple, small CSS for the animation.
 ```
 Simple as that.
 
+In this section, what is really relevant for the dynamic page loading are the conditions stated and the function ```switchScenes()```. If you'd like to read more about the specifics and the devastating error I faced during the writing of the audio code, feel free to skip on ahead to the [audio section of this documentation.](#add link)
+
 Before I get to explaining ```checkHasInteracted()```, I have to explain why I resorted to a function for this to begin with. ```checkHasInteracted()``` is simply a function that stores the code that plays the audio, on the condition that ```hasInteracted``` is true. So initially, I simply had this written out: 
 
 ```js
@@ -148,7 +153,7 @@ if (clientY < 500 && !hasInteracted) {
   hasInteracted = true;
   bodyElement.classList.add("master-sword-main-transition");
   setTimeout(switchScenes, 8000);
-// new code starts here
+  // new code starts here
   function play() {
     let audio = new Audio("./assets/audio/buildup-audio.mp3");
     audio.play();
@@ -167,6 +172,93 @@ So you could only imagine what I was hearing.
 
 Or, if you don't want to imagine, I've provided a link to the audio on YouTube. Be warned that it is [very loud.](youtube link)
 
+
+It was essentially executing the audio for _every update of the mouse position,_ which is happening constantly, with each pixel. So I had to find another way.
+
+My first solution was the following:
+```js
+// same code as before
+if (clientY < 500 && !hasInteracted) {
+  hasInteracted = true;
+  bodyElement.classList.add("master-sword-main-transition");
+  setTimeout(switchScenes, 8000);
+
+  // new code starts here
+  if (hasInteracted) {
+    function play() {
+      let audio = new Audio("./assets/audio/buildup-audio.mp3");
+      audio.play();
+    }
+
+    console.log("hasInteracted is true");
+    play();
+  } else {
+    console.log("hasInteracted is false");
+  }
+}
+```
+But this did the exact same thing. Then, I separated them:
+```js
+    if (clientY < 500 && !hasInteracted) {
+      hasInteracted = true;
+      bodyElement.classList.add("master-sword-main-transition");
+      setTimeout(switchScenes, 8000);
+      checkHasInteracted();
+    }
+
+    
+    if (hasInteracted === true) {
+      function play() {
+        var audio = new Audio("../docs/assets/audio/buildup-audio.mp3");
+        audio.play();
+      }
+      console.log("hasInteracted is true");
+      play();
+    } else {
+      console.log("hasInteracted is false");
+    }
+   }
+```
+Once again, the same story, which I should have expected.
+
+Eventually, what worked for me was passing a function: ```checkHasInteracted()```, which is just a function with the same exact code, which solved my problem.
+```js
+if (clientY < 500 && !hasInteracted) {
+  hasInteracted = true;
+  bodyElement.classList.add("master-sword-main-transition");
+  setTimeout(switchScenes, 8000);
+  checkHasInteracted();
+}
+
+function checkHasInteracted() {
+  if (hasInteracted === true) {
+    function play() {
+      var audio = new Audio("../docs/assets/audio/buildup-audio.mp3");
+      audio.play();
+    }
+    console.log("hasInteracted is true");
+    play();
+  } else {
+    console.log("hasInteracted is false");
+  }
+}
+```
+Now the audio plays only once, and does not explode my ears, your ears, or the users ears.
+
+Here is the code for ```switchScenes()```
+```js
+function switchScenes() {
+     bodyElement.innerHTML = DYNAMIC_DATA.Pages["cards-revealed"];
+     bodyElement.classList.remove("master-sword-main-transition");
+     function play() {
+       var audio = new Audio("../docs/assets/audio/reveal-audio.mp3");
+       audio.play();
+     }
+     play();
+   }
+```
+
+Like I said, initially I used ```innerHTML```, but I found that there were much better methods of going about it. I found soon however
 
 Since I still needed to write the actual code concerning the specific triggers and events in which I would consequently append the last page to using ```replaceChild(a,b)```, I will be leaving it up to you here what you decide to do: either continue reading on the code where I append said pages, though without context of what the surrounding conditions mean, or go on to [the next step](#...) and read everything in order, where I will also briefly discuss the appending of the elements.
 
