@@ -89,7 +89,7 @@ itemPopup.addEventListener("click", () => {
   }
 });
 ```
-For each index of flip card, I appended the different images and text to the cards. N
+For each index of flip card, I appended the different images and text to the cards. 
 
 I had to end up scrapping this code, but it was valuable in teaching me how to handle the API for when I later on ended up getting the actual API content I wanted to use.
 
