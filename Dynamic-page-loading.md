@@ -143,7 +143,7 @@ Here is the simple, small CSS for the animation.
 ```
 Simple as that.
 
-In this section, what is really relevant for the dynamic page loading are the conditions stated and the function ```switchScenes()```. If you'd like to read more about the specifics and the devastating error I faced during the writing of the audio code, feel free to skip on ahead to the [audio section of this documentation.](#add link)
+In this section, what is really relevant for the dynamic page loading are the conditions stated and the function ```switchScenes()```. If you'd like to read more about the specifics and the devastating error I faced during the writing of the audio code, feel free to skip on ahead to the [audio section of this documentation.](https://github.com/rosemulazada/web-app-from-scratch-2324/wiki/Timing-the-audio)
 
 Before I get to explaining ```checkHasInteracted()```, I have to explain why I resorted to a function for this to begin with. ```checkHasInteracted()``` is simply a function that stores the code that plays the audio, on the condition that ```hasInteracted``` is true. So initially, I simply had this written out: 
 
