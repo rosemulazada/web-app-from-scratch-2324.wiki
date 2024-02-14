@@ -161,6 +161,10 @@ if (clientY < 500 && !hasInteracted) {
 }       
 ```
 
+Now, the variable ```clientY``` lives inside a function inside a function. The direct parent function of the element was the function ```elementDrag(e)```. This is the function that allowed directly for the dragging of the Master Sword out of the pedestal on the page. This means that because this function executes while the element is being dragged, which it is meant to, ```clientY``` is being updated with every change in the cursor position. 
+
+So you could only imagine what I was hearing.
+
 
 Since I still needed to write the actual code concerning the specific triggers and events in which I would consequently append the last page to using ```replaceChild(a,b)```, I will be leaving it up to you here what you decide to do: either continue reading on the code where I append said pages, though without context of what the surrounding conditions mean, or go on to [the next step](#...) and read everything in order, where I will also briefly discuss the appending of the elements.
 
