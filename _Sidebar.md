@@ -5,3 +5,4 @@ As promised, here, I'll start on discussing the actual process from start to fin
 
 1. [The Start: Flip Cards](https://github.com/rosemulazada/web-app-from-scratch-2324/wiki/The-Start:-Flip-Cards)
 2. [Dynamic page loading](https://github.com/rosemulazada/web-app-from-scratch-2324/wiki/Dynamic-page-loading)
+3. [Timing the audio](https://github.com/rosemulazada/web-app-from-scratch-2324/wiki/Timing-the-audio)
