@@ -1,3 +1,7 @@
+This code was heavily sourced from [the original by W3Schools,](https://www.w3schools.com/howto/howto_js_draggable.asp) a site I generally try to avoid for solutions in favor for more modern alternatives like MDN, but I found that this was a very straight forward approach to dragging that doesn't depend on any libaries like ```draggable.js```
+
+At first, I played around in their remote editor (which I didn't know they had but it was quite nice to play around in without being worried about losing my work!) I've set it up in a [CodePen](https://codepen.io/roza-m/pen/abMPBqz?editors=1010) to see the base code I ended up putting into this project as a foundation to work up from. I focused on simply making something happen once you had dragged a certain amount. Beware the sudden, bright red background.
+
 ```js
 function draggableElement(draggableElementEvent) {
   var pos1 = 0;
