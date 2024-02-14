@@ -239,7 +239,7 @@ itemPopup.addEventListener("click", () => {
 }
 ```
 
-```cardsRevealedScene``` is the last page and last key in the object DYNAMIC_PAGES.Pages, and no other dynamic page loading follows after this.
+```cardsRevealedScene``` is the last page and last key in the object ```DYNAMIC_PAGES.Pages```, and no other dynamic page loading follows after this.
 
 The only last addition to this is that when defining ```masterSwordScene``` the first time around, i added ```.firstChild``` at the end, which is redundant because the bodyElement is empty when I first append this to it, so it was removed. Here is the code in question.
 
