@@ -1,0 +1,3 @@
+Initially, when I started on this file, I had an [audio file sourced from YouTube](https://www.youtube.com/watch?v=69AyYUJUBTg). It sounded a little old-timey, because it is, but it gave me just the right amount of nostalgia and so I decided to download a little audio file from it. This I imported under its personal little folder, ```./assets/audio/tloz-audio.mp3```
+
+At first, I had simply written a function to play the audio at the same time ...
