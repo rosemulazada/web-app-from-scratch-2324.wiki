@@ -241,6 +241,21 @@ itemPopup.addEventListener("click", () => {
 
 ```cardsRevealedScene``` is the last page and last key in the object DYNAMIC_PAGES.Pages, and no other dynamic page loading follows after this.
 
-The only last addition to this is
+The only last addition to this is that when defining ```masterSwordScene``` the first time around, i added ```.firstChild``` at the end, which is redundant because the bodyElement is empty when I first append this to it, so it was removed. Here is the code in question.
+
+```js
+// redundant
+const masterSwordScene = new DOMParser().parseFromString(
+  DYNAMIC_PAGES.Pages["master-sword"],
+  "text/html"
+).body.firstChild;
+
+// correct
+const masterSwordScene = new DOMParser().parseFromString(
+  DYNAMIC_PAGES.Pages["master-sword"],
+  "text/html"
+).body;
+```
+
 <!-- Since I still needed to write the actual code concerning the specific triggers and events in which I would consequently append the last page to using ```replaceChild(a,b)```, I will be leaving it up to you here what you decide to do: either continue reading on the code where I append said pages, though without context of what the surrounding conditions mean, or go on to [the next step](#...) and read everything in order, where I will also briefly discuss the appending of the elements. -->
 
