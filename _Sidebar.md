@@ -10,4 +10,4 @@ As promised, here, I'll start on discussing the actual process from start to fin
 5. [Hyrule Compendium API & Personal Data JSON](https://github.com/rosemulazada/web-app-from-scratch-2324/wiki/Hyrule-Compendium-API-&-Personal-Data-JSON)
 6. [Accessibility](https://github.com/rosemulazada/web-app-from-scratch-2324/wiki/Accessibility)
 7. [The End: Reflecting on this project](https://github.com/rosemulazada/web-app-from-scratch-2324/wiki/The-End:-Reflecting-on-this-project)
-8. [External Data Sources]()
+8. [External Data Sources](https://github.com/rosemulazada/web-app-from-scratch-2324/wiki/External-Data-Sources)
