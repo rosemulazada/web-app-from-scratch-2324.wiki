@@ -70,7 +70,7 @@ Now, the variable ```clientY``` lives inside a function inside a function. The d
 
 So you could only imagine what I was hearing.
 
-Or, if you don't want to imagine, I've provided a link to the audio on YouTube. Be warned that it is [very loud.](youtube link)
+Or, if you don't want to imagine, I've provided a link to the audio on YouTube. Be warned that it is [very loud.](https://youtu.be/6Strurx-CWg)
 
 
 It was essentially executing the audio for _every update of the mouse position,_ which is happening constantly, with each pixel. So I had to find another way.
