@@ -119,11 +119,6 @@ Here is the code for ```switchScenes()```
 function switchScenes() {
      bodyElement.innerHTML = DYNAMIC_DATA.Pages["cards-revealed"];
      bodyElement.classList.remove("master-sword-main-transition");
-     function play() {
-       var audio = new Audio("../docs/assets/audio/reveal-audio.mp3");
-       audio.play();
-     }
-     play();
    }
 ```
 
