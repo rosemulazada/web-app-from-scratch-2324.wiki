@@ -123,10 +123,45 @@ if (clientY < 500 && !hasInteracted) {
 
 Here is the simple, small CSS for the animation.
 ```css
+/* the animation on the specific class */
+.master-sword-main-transition {
+  animation: master-sword-transition-keyframes 10s forwards;
+}
 
+@keyframes master-sword-transition-keyframes {
+  0% {
+    opacity: 1;
+  }
+
+  100% {
+    opacity: 0;
+  }
+}
+```
+Simple as that.
+
+Before I get to explaining ```checkHasInteracted()```, I have to explain why I resorted to a function for this to begin with. ```checkHasInteracted()``` is simply a function that stores the code that plays the audio, on the condition that ```hasInteracted``` is true. So initially, I simply had this written out: 
+
+```js
+// the same code as above
+if (clientY < 500 && !hasInteracted) {
+  hasInteracted = true;
+  bodyElement.classList.add("master-sword-main-transition");
+  setTimeout(switchScenes, 8000);
+// new code starts here
+  function play() {
+    let audio = new Audio("./assets/audio/buildup-audio.mp3");
+    audio.play();
+  }
+
+  console.log("hasInteracted is true");
+  play();
+} else {
+  console.log("hasInteracted is false");
+}       
 ```
 
 
-Since I still needed to write the actual code concerning the specific triggers and events in which I would consequently append the other pages to using ```replaceChild(a,b)```, I will be leaving it up to you here what you decide to do: either continue reading on the code where I append said pages, though without context of what the surrounding conditions mean, or go on to [the next step](#...) and read everything in order, where I will also briefly discuss the appending of the elements.
+Since I still needed to write the actual code concerning the specific triggers and events in which I would consequently append the last page to using ```replaceChild(a,b)```, I will be leaving it up to you here what you decide to do: either continue reading on the code where I append said pages, though without context of what the surrounding conditions mean, or go on to [the next step](#...) and read everything in order, where I will also briefly discuss the appending of the elements.
 
 [TBA]
