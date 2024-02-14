@@ -7,6 +7,7 @@ Of course, no project is without its ups and downs. So here, I have a checklist 
  - The audio effect really seals the deal and is synced nicely!
  - Sought things out myself as much as I possibly could, or asked teammates if they knew of a way to achieve what I was struggling with, before consulting anything else
  - Dynamic page loading
+- Dynamic HTML content (images/text) (API and JSON file)
 
 ### Things I managed, but would have loved to do better
  - Smoother between the pages (exclude the first page transition to the second)
